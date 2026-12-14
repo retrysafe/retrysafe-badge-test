@@ -1,0 +1,10 @@
+{
+  "name": "retrysafe-badge-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A test repository for the RetrySafe GitHub Action and its badge.",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@retrysafe/tester": "0.1.0"
+  }
+}

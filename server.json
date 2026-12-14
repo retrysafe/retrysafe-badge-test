@@ -1,0 +1,9 @@
+{
+  "name": "retrysafe-badge-test",
+  "version": "0.1.0",
+  "honorArgumentKey": true,
+  "honorMetaKey": true,
+  "defaultOperation": {
+    "idempotency": "keyed"
+  }
+}
